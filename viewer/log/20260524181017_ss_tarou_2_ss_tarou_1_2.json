@@ -1,0 +1,292 @@
+{
+  "players": [
+    {
+      "id": "P1",
+      "name": "ss_tarou_2"
+    },
+    {
+      "id": "P2",
+      "name": "ss_tarou_1"
+    }
+  ],
+  "moves": [
+    {
+      "turn": 1,
+      "player": "P1",
+      "piece": "U",
+      "rotation_flip": 0,
+      "pos": [
+        "3",
+        "4"
+      ]
+    },
+    {
+      "turn": 1,
+      "player": "P2",
+      "piece": "A",
+      "rotation_flip": 0,
+      "pos": [
+        "A",
+        "A"
+      ]
+    },
+    {
+      "turn": 2,
+      "player": "P1",
+      "piece": "B",
+      "rotation_flip": 0,
+      "pos": [
+        "3",
+        "7"
+      ]
+    },
+    {
+      "turn": 2,
+      "player": "P2",
+      "piece": "B",
+      "rotation_flip": 0,
+      "pos": [
+        "9",
+        "8"
+      ]
+    },
+    {
+      "turn": 3,
+      "player": "P1",
+      "piece": "J",
+      "rotation_flip": 2,
+      "pos": [
+        "6",
+        "6"
+      ]
+    },
+    {
+      "turn": 3,
+      "player": "P2",
+      "piece": "N",
+      "rotation_flip": 0,
+      "pos": [
+        "A",
+        "5"
+      ]
+    },
+    {
+      "turn": 4,
+      "player": "P1",
+      "piece": "M",
+      "rotation_flip": 1,
+      "pos": [
+        "4",
+        "9"
+      ]
+    },
+    {
+      "turn": 4,
+      "player": "P2",
+      "piece": "L",
+      "rotation_flip": 6,
+      "pos": [
+        "5",
+        "9"
+      ]
+    },
+    {
+      "turn": 5,
+      "player": "P1",
+      "piece": "O",
+      "rotation_flip": 7,
+      "pos": [
+        "6",
+        "3"
+      ]
+    },
+    {
+      "turn": 5,
+      "player": "P2",
+      "piece": "K",
+      "rotation_flip": 3,
+      "pos": [
+        "3",
+        "B"
+      ]
+    },
+    {
+      "turn": 6,
+      "player": "P1",
+      "piece": "R",
+      "rotation_flip": 0,
+      "pos": [
+        "A",
+        "3"
+      ]
+    },
+    {
+      "turn": 6,
+      "player": "P2",
+      "piece": "J",
+      "rotation_flip": 0,
+      "pos": [
+        "2",
+        "7"
+      ]
+    },
+    {
+      "turn": 7,
+      "player": "P1",
+      "piece": "F",
+      "rotation_flip": 0,
+      "pos": [
+        "C",
+        "6"
+      ]
+    },
+    {
+      "turn": 7,
+      "player": "P2",
+      "piece": "E",
+      "rotation_flip": 2,
+      "pos": [
+        "B",
+        "9"
+      ]
+    },
+    {
+      "turn": 8,
+      "player": "P1",
+      "piece": "K",
+      "rotation_flip": 1,
+      "pos": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "turn": 8,
+      "player": "P2",
+      "piece": "C",
+      "rotation_flip": 2,
+      "pos": [
+        "6",
+        "7"
+      ]
+    },
+    {
+      "turn": 9,
+      "player": "P1",
+      "piece": "T",
+      "rotation_flip": 0,
+      "pos": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "turn": 9,
+      "player": "P2",
+      "piece": "U",
+      "rotation_flip": 0,
+      "pos": [
+        "7",
+        "C"
+      ]
+    },
+    {
+      "turn": 10,
+      "player": "P1",
+      "piece": "L",
+      "rotation_flip": 5,
+      "pos": [
+        "D",
+        "2"
+      ]
+    },
+    {
+      "turn": 10,
+      "player": "P2",
+      "piece": "M",
+      "rotation_flip": 3,
+      "pos": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "turn": 11,
+      "player": "P1",
+      "piece": "G",
+      "rotation_flip": 2,
+      "pos": [
+        "5",
+        "1"
+      ]
+    },
+    {
+      "turn": 11,
+      "player": "P2",
+      "piece": "O",
+      "rotation_flip": 2,
+      "pos": [
+        "B",
+        "B"
+      ]
+    },
+    {
+      "turn": 12,
+      "player": "P1",
+      "piece": "E",
+      "rotation_flip": 2,
+      "pos": [
+        "9",
+        "1"
+      ]
+    },
+    {
+      "turn": 12,
+      "player": "P2",
+      "piece": "R",
+      "rotation_flip": 4,
+      "pos": [
+        "1",
+        "C"
+      ]
+    },
+    {
+      "turn": 13,
+      "player": "P1",
+      "piece": "D",
+      "rotation_flip": 0,
+      "pos": [
+        "5",
+        "7"
+      ]
+    },
+    {
+      "turn": 13,
+      "player": "P2",
+      "action": "pass"
+    },
+    {
+      "turn": 14,
+      "player": "P1",
+      "piece": "A",
+      "rotation_flip": 0,
+      "pos": [
+        "5",
+        "3"
+      ]
+    },
+    {
+      "turn": 15,
+      "player": "P1",
+      "action": "pass"
+    }
+  ],
+  "end": {
+    "reason": "normal",
+    "winner": "P1",
+    "score": {
+      "P1": 58,
+      "P2": 50
+    }
+  }
+}
